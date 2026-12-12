@@ -570,7 +570,7 @@
 
                 <div class="deadline-row" role="group" aria-label="마감 조정 방식">
                   <button type="button" id="keepBtn" aria-pressed="true">마감 유지<br /> 하루 분량 조금 늘리기</button>
-                  <button type="button" id="delayBtn" aria-pressed="false">3일 미루기<br /> 지금 속도 그대로</button>
+                  <button type="button" id="delayBtn" aria-pressed="false">4일 미루기<br /> 지금 속도 그대로</button>
                 </div>
 
                 <div class="demo-actions">
@@ -764,7 +764,7 @@
             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 13 4 4L19 7" stroke="#0dbd8b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>자동 재배분 무제한</strong> — 밀릴 때마다 다시 짜줘요</span></li>
             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 13 4 4L19 7" stroke="#0dbd8b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>목표 무제한</li>
             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 13 4 4L19 7" stroke="#0dbd8b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>컨디션별 최소 루틴 제안 (“오늘은 10분만”)</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 13 4 4L19 7" stroke="#0dbd8b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>주간 리뷰·통계·위젯 (출시 예정)</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 13 4 4L19 7" stroke="#0dbd8b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>주간 리뷰 / 통계·위젯(출시 예정)</li>
           </ul>
         </article>
 
@@ -777,7 +777,7 @@
             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 13 4 4L19 7" stroke="#2fd6a5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>자동 재배분 무제한</strong> — 밀릴 때마다 다시 짜줘요</span></li>
             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 13 4 4L19 7" stroke="#2fd6a5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>목표 무제한</li>
             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 13 4 4L19 7" stroke="#2fd6a5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>컨디션별 최소 루틴 제안 (“오늘은 10분만”)</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 13 4 4L19 7" stroke="#2fd6a5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>주간 리뷰·통계·위젯 (출시 예정)</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 13 4 4L19 7" stroke="#2fd6a5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>주간 리뷰 / 통계·위젯(출시 예정)</li>
           </ul>
         </article>
 
@@ -821,7 +821,7 @@
         </details>
         <details>
           <summary>무료와 Pro는 뭐가 다른가요?<span class="plus" aria-hidden="true">+</span></summary>
-          <p>무료는 목표 1개, 오늘 루틴, 진행률, 자동 재배분 월 1회를 제공합니다. Pro는 자동 재배분과 목표가 무제한이고, 컨디션별 최소 루틴 제안과 주간 리뷰·통계·위젯(출시 예정)이 추가됩니다. 가격은 월 4,900원, 연 29,900원이며, 평생 이용권은 출시 초기 가격 39,900원입니다.</p>
+          <p>무료는 목표 1개, 오늘 루틴, 진행률, 자동 재배분 월 1회를 제공합니다. Pro는 자동 재배분과 목표가 무제한이고, 컨디션별 최소 루틴 제안과 주간 리뷰와 통계·위젯(출시 예정)이 추가됩니다. 가격은 월 4,900원, 연 29,900원이며, 평생 이용권은 출시 초기 가격 39,900원입니다.</p>
         </details>
         <details>
           <summary>언제 출시되나요?<span class="plus" aria-hidden="true">+</span></summary>
@@ -866,21 +866,21 @@
     toeic: {
       title: "3개월 안에 토익 850점",
       dday: "D-46", pct: "42%", statDays: "18일", statWeek: "4/7일",
-      normalMeta: "약 50분", reroutedMeta: "오늘은 약 15분만",
+      normalMeta: "약 50분", reroutedMeta: "오늘은 약 30분만",
       normal: [
         { name: "영어 단어 30개", meta: "15분", done: true },
         { name: "리스닝 Part 3 듣기", meta: "20분", done: false },
         { name: "실전 문제 10개", meta: "15분", done: false }
       ],
       keep: [
-        { name: "영어 단어 10개", meta: "30개 → 10개", done: false, shrunk: true },
-        { name: "리스닝 10분만 듣기", meta: "20분 → 10분", done: false, shrunk: true },
-        { name: "실전 문제는 내일부터", meta: "재배분 완료", done: false }
+        { name: "영어 단어 15개", meta: "30개 → 15개", done: false, shrunk: true },
+        { name: "리스닝 15분만 듣기", meta: "20분 → 15분", done: false, shrunk: true },
+        { name: "실전 문제 2개만", meta: "10개 → 2개", done: false, shrunk: true }
       ],
       delay: [
-        { name: "영어 단어 10개", meta: "30개 → 10개", done: false, shrunk: true },
-        { name: "리스닝 10분만 듣기", meta: "20분 → 10분", done: false, shrunk: true },
-        { name: "마감 3일 연장", meta: "지금 속도 유지", done: false }
+        { name: "영어 단어 15개", meta: "30개 → 15개", done: false, shrunk: true },
+        { name: "리스닝 15분만 듣기", meta: "20분 → 15분", done: false, shrunk: true },
+        { name: "마감 4일 연장", meta: "지금 속도 유지", done: false }
       ]
     },
     run: {
@@ -900,27 +900,27 @@
       delay: [
         { name: "15분만 걷고 뛰기", meta: "4km → 1.5km", done: false, shrunk: true },
         { name: "스트레칭", meta: "5분", done: false },
-        { name: "완주일 3일 연장", meta: "지금 속도 유지", done: false }
+        { name: "완주일 4일 연장", meta: "지금 속도 유지", done: false }
       ]
     },
     portfolio: {
       title: "6주 안에 포트폴리오 완성",
       dday: "D-24", pct: "58%", statDays: "15일", statWeek: "5/7일",
-      normalMeta: "약 90분", reroutedMeta: "오늘은 약 25분만",
+      normalMeta: "약 90분", reroutedMeta: "오늘은 약 45분만",
       normal: [
         { name: "대표 프로젝트 글 다듬기", meta: "40분", done: true },
         { name: "케이스 스터디 1개 작성", meta: "30분", done: false },
         { name: "소개 문단 수정", meta: "20분", done: false }
       ],
       keep: [
-        { name: "케이스 스터디 도입부만 작성", meta: "30분 → 15분", done: false, shrunk: true },
-        { name: "소개 문단 한 줄 수정", meta: "20분 → 10분", done: false, shrunk: true },
+        { name: "케이스 스터디 도입부 작성", meta: "30분 → 25분", done: false, shrunk: true },
+        { name: "소개 문단 수정", meta: "20분 → 20분", done: false, shrunk: true },
         { name: "나머지는 다음 주로", meta: "재배분 완료", done: false }
       ],
       delay: [
-        { name: "케이스 스터디 도입부만 작성", meta: "30분 → 15분", done: false, shrunk: true },
-        { name: "소개 문단 한 줄 수정", meta: "20분 → 10분", done: false, shrunk: true },
-        { name: "마감 3일 연장", meta: "지금 속도 유지", done: false }
+        { name: "케이스 스터디 도입부 작성", meta: "30분 → 25분", done: false, shrunk: true },
+        { name: "소개 문단 수정", meta: "20분 → 20분", done: false, shrunk: true },
+        { name: "마감 4일 연장", meta: "지금 속도 유지", done: false }
       ]
     }
   };
@@ -977,7 +977,7 @@
     var g = GOALS[state.goal];
     document.getElementById("appGoal").textContent = g.title;
     document.getElementById("appDday").textContent = state.rerouted && state.mode === "delay"
-      ? g.dday.replace(/\d+/, function(n){ return String(parseInt(n, 10) + 3); })
+      ? g.dday.replace(/\d+/, function(n){ return String(parseInt(n, 10) + 4); })
       : g.dday;
     document.getElementById("appPct").textContent = g.pct;
     document.getElementById("progressFill").style.width = g.pct;
@@ -1000,7 +1000,7 @@
     } else {
       routeMsg.innerHTML = state.mode === "keep"
         ? "경로를 다시 찾았어요. <span>마감은 그대로, 남은 분량을 나눠 배치했어요.</span>"
-        : "경로를 다시 찾았어요. <span>마감을 3일 미루고 지금 속도를 유지해요.</span>";
+        : "경로를 다시 찾았어요. <span>마감을 4일 미루고 지금 속도를 유지해요.</span>";
       renderTasks(state.mode === "keep" ? g.keep : g.delay);
       rerouteBtn.hidden = true;
       resetBtn.hidden = false;
